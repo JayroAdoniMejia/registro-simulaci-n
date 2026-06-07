@@ -1,0 +1,93 @@
+/* Paleta DIPP - UNAH */
+:root {
+    --azul-dipp: #003366;
+    --azul-dipp-oscuro: #002244;
+    --fondo-claro: #f0f2f5;
+    --blanco: #ffffff;
+    --texto-oscuro: #212529;
+    --gris-secundario: #6c757d;
+}
+
+body {
+    background-color: var(--fondo-claro);
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+
+/* Sidebar - forzar fondo azul */
+.sidebar {
+    background-color: var(--azul-dipp) !important;
+    min-height: 100vh;
+}
+
+/* Por si alguna clase bg-dark aparece */
+.bg-dark {
+    background-color: var(--azul-dipp) !important;
+}
+
+.sidebar .nav-link {
+    color: #f0f2f5 !important;
+}
+
+.sidebar .nav-link:hover {
+    background-color: var(--azul-dipp-oscuro);
+    border-radius: 8px;
+}
+
+.sidebar h5 {
+    color: white !important;
+    font-weight: 600;
+}
+
+/* Encabezados principales */
+h1, h2, h3, h4 {
+    color: var(--azul-dipp);
+}
+
+/* Tablas */
+.table thead th {
+    background-color: var(--azul-dipp);
+    color: white;
+    border-color: var(--azul-dipp-oscuro);
+}
+
+.table-bordered {
+    border-color: #dee2e6;
+}
+
+/* Botones */
+.btn-primary {
+    background-color: var(--azul-dipp);
+    border-color: var(--azul-dipp);
+}
+.btn-primary:hover {
+    background-color: var(--azul-dipp-oscuro);
+    border-color: var(--azul-dipp-oscuro);
+}
+
+/* Tarjetas */
+.card {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.card-header {
+    background-color: var(--azul-dipp);
+    color: white;
+    border-radius: 12px 12px 0 0 !important;
+}
+
+/* Enlaces */
+a:not(.nav-link) {
+    color: var(--azul-dipp);
+}
+a:not(.nav-link):hover {
+    color: var(--azul-dipp-oscuro);
+}
+
+/* Alertas */
+.alert-info {
+    background-color: #e6f0ff;
+    border-color: #b8d0ff;
+    color: var(--azul-dipp);
+}
